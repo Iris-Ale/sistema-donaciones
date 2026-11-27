@@ -1,0 +1,36 @@
+:root {
+  --bg: #f1f5f4; --surface: #ffffff; --ink: #17252a; --muted: #5d6f73;
+  --line: #d3dcda; --accent: #0f6b63; --accent-ink: #ffffff; --danger: #b3372f;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 48px; }
+h1 { font-size: 1.7rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 0 0 24px; }
+section { background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  padding: 20px; margin-bottom: 20px; }
+h2 { font-size: 1.05rem; margin: 0 0 14px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+label { display: block; font-size: .85rem; color: var(--muted); margin-bottom: 4px; }
+input { width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 6px;
+  font: inherit; color: var(--ink); background: #fff; }
+input:focus-visible, button:focus-visible { outline: 3px solid #7cc4bb; outline-offset: 1px; }
+input[readonly] { background: #eef2f1; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+button { font: inherit; padding: 9px 16px; border-radius: 6px; border: 1px solid var(--accent);
+  background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+button.sec { background: #fff; color: var(--accent); }
+button.del { background: #fff; color: var(--danger); border-color: var(--danger); }
+button.sm { padding: 5px 10px; font-size: .85rem; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-bottom: 14px; }
+.bar > div { flex: 1 1 200px; }
+.wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 720px; }
+th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+th { font-size: .85rem; color: var(--muted); font-weight: 600; }
+td.num { font-variant-numeric: tabular-nums; }
+td.row-actions { display: flex; gap: 6px; }
+.empty { color: var(--muted); padding: 18px 10px; }
+#msg { min-height: 1.4em; margin-top: 12px; font-size: .92rem; }
+#msg.ok { color: var(--accent); } #msg.err { color: var(--danger); }

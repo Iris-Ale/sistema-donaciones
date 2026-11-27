@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistema de donaciones</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Sistema de donaciones</h1>
+  <p class="sub">Registra, consulta, modifica y elimina donaciones.</p>
+
+  <section>
+    <h2 id="form-title">Registrar donación</h2>
+    <div class="grid">
+      <div><label for="id">ID</label><input id="id" placeholder="D003"></div>
+      <div><label for="donante">Donante</label><input id="donante"></div>
+      <div><label for="monto">Monto</label><input id="monto" type="number" min="0" step="0.01"></div>
+      <div><label for="moneda">Moneda</label><input id="moneda" placeholder="MXN"></div>
+      <div><label for="causa">Causa</label><input id="causa"></div>
+      <div><label for="metodo_pago">Método de pago</label><input id="metodo_pago"></div>
+      <div><label for="fecha">Fecha</label><input id="fecha" type="date"></div>
+    </div>
+    <div class="actions">
+      <button id="guardar">Registrar donación</button>
+      <button id="cancelar" class="sec" hidden>Cancelar edición</button>
+    </div>
+    <div id="msg" role="status"></div>
+  </section>
+
+  <section>
+    <h2>Donaciones</h2>
+    <div class="bar">
+      <div><label for="buscar-id">Buscar por ID</label><input id="buscar-id" placeholder="D002"></div>
+      <button id="btn-id" class="sec">Buscar ID</button>
+      <button id="btn-todas">Ver todas</button>
+    </div>
+    <div class="wrap">
+      <table>
+        <thead><tr><th>ID</th><th>Donante</th><th>Monto</th><th>Moneda</th><th>Causa</th><th>Método de pago</th><th>Fecha</th><th></th></tr></thead>
+        <tbody id="tabla"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
